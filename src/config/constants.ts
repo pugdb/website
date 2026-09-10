@@ -12,7 +12,6 @@ export const SITE_CONFIG = {
 export const NAV_ITEMS = [
   { name: 'Features', href: '/features' },
   { name: 'Bench', href: '/bench' },
-  { name: 'Showcase', href: '/showcase' },
   { name: 'Docs', href: '/docs' },
   { name: 'Blog', href: SITE_CONFIG.blogUrl },
   { name: 'GitHub', href: SITE_CONFIG.githubUrl, external: true },
